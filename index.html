@@ -476,7 +476,7 @@ footer{border-top:1px solid var(--line);padding:54px 0 40px;background:var(--nav
         <div class="eyebrow">Wer dahintersteht</div>
         <h2>Ich bin Ute Müller — und ich baue deine KI selbst.</h2>
         <p class="intro">Keine Agentur mit Account-Managern, keine Weiterreichung an Junioren. Wer mit mir spricht, spricht mit der Person, die die Lösung entwickelt, testet und betreut. Das macht die Zusammenarbeit direkt, schnell und ehrlich.</p>
-       <p class="intro">Ich arbeite aus Schleswig-Holstein heraus mit Betrieben in ganz Norddeutschland und remote deutschlandweit.</p>
+       <p class="intro">Ich komme aus der IT und habe rund 15 Jahre Websites und Webshops gebaut, bevor KI-Automatisierung mein Schwerpunkt wurde. Ich arbeite aus Schleswig-Holstein heraus mit Betrieben in ganz Norddeutschland und remote deutschlandweit.</p>
         <p class="intro">Mein Fokus liegt auf Immobilienmaklern. Auch Coaches und Berater, die Anfragen automatisiert qualifizieren wollen, unterstütze ich.</p>
         <ul>
           <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Ein Ansprechpartner vom ersten Gespräch bis zum laufenden Betrieb</li>
@@ -575,13 +575,34 @@ footer{border-top:1px solid var(--line);padding:54px 0 40px;background:var(--nav
 {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
+  "@id": "https://www.ki-mueller.de/#organisation",
   "name": "ki-mueller.de – KI-Automatisierung Ute Müller",
   "image": "https://www.ki-mueller.de/ute-mueller.jpg",
   "url": "https://www.ki-mueller.de",
   "telephone": "+4915127279108",
   "email": "info@ki-mueller.de",
   "priceRange": "€€",
-  "founder": { "@type": "Person", "name": "Ute Müller" },
+  "founder": {
+    "@type": "Person",
+    "@id": "https://www.ki-mueller.de/#ute-mueller",
+    "name": "Ute Müller",
+    "jobTitle": "KI-Automatisierung",
+    "image": "https://www.ki-mueller.de/ute-mueller.jpg",
+    "url": "https://www.ki-mueller.de/#ueber-mich",
+    "worksFor": {
+      "@id": "https://www.ki-mueller.de/#organisation"
+    },
+    "description": "Kommt aus der IT und hat rund 15 Jahre Websites und Webshops gebaut, bevor KI-Automatisierung ihr Schwerpunkt wurde.",
+    "knowsAbout": [
+      "KI-Telefonassistent",
+      "Chatbot",
+      "Prozessautomatisierung",
+      "n8n",
+      "Claude",
+      "Webentwicklung",
+      "EU AI Act"
+    ]
+  },
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Kleine Koppel 5",
@@ -591,12 +612,34 @@ footer{border-top:1px solid var(--line);padding:54px 0 40px;background:var(--nav
     "addressCountry": "DE"
   },
   "areaServed": [
-    { "@type": "State", "name": "Schleswig-Holstein" },
-    { "@type": "City", "name": "Hamburg" },
-    { "@type": "Country", "name": "Deutschland" }
+    {
+      "@type": "State",
+      "name": "Schleswig-Holstein"
+    },
+    {
+      "@type": "City",
+      "name": "Hamburg"
+    },
+    {
+      "@type": "Country",
+      "name": "Deutschland"
+    }
   ],
   "description": "KI-Automatisierung für kleine Unternehmen: KI-Telefonassistenten, Website-Chatbots, Prozessautomatisierung und Lead-Generierung. Persönlich, ohne Agentur-Apparat.",
-  "knowsAbout": ["KI-Telefonassistent", "KI-Telefonagent", "Chatbot", "Prozessautomatisierung", "n8n", "Lead-Generierung"]
+  "knowsAbout": [
+    "KI-Telefonassistent",
+    "KI-Telefonagent",
+    "Chatbot",
+    "Prozessautomatisierung",
+    "n8n",
+    "Lead-Generierung",
+    "KI-Beratung",
+    "KI-Schulung",
+    "Claude"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/company/ki-mueller"
+  ]
 }
 </script>
 <!-- FAQ -->
